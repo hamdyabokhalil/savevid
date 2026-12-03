@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /api/
 
-Sitemap: https://savevid.example.com/sitemap.xml
+Sitemap: https://savevid.app/sitemap.xml
+
